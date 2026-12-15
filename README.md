@@ -1,0 +1,1 @@
+# Tugas-Besar-Mesin-Penggiling-Padi-Dinamika-Rotasi-ITS
